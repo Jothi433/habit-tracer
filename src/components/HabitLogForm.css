@@ -1,0 +1,50 @@
+.habit-form-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f4f4f8;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.habit-form-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.habit-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.habit-form-container label {
+  font-weight: 500;
+  color: #555;
+}
+
+.habit-form-container input,
+.habit-form-container select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.habit-form-container button {
+  padding: 12px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.habit-form-container button:hover {
+  background: #667eea;
+}

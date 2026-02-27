@@ -1,0 +1,57 @@
+.habit-list-container {
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.habit-list-container h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.habit-list-container button {
+  padding: 10px 15px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.habit-list-container button:hover {
+  background: #667eea;
+}
+
+.habit-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.habit-table th, .habit-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.habit-table th {
+  background: #f0f0f5;
+}
+
+.habit-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.habit-table button {
+  padding: 5px 10px;
+  background: #ff7eb3;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.habit-table button:hover {
+  background: #ff4d94;
+}

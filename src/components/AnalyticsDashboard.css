@@ -1,0 +1,54 @@
+.analytics-container {
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.analytics-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.charts-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.chart-card {
+  flex: 1;
+  min-width: 250px;
+  background: #f4f4f8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.chart-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+.analytics-actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.analytics-actions button {
+  padding: 12px 20px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.analytics-actions button:hover {
+  background: #667eea;
+}

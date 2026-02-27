@@ -1,0 +1,81 @@
+.habit-form-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #f4f4f8;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.habit-form-container h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+}
+
+.habit-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.habit-form-container label {
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.habit-form-container input,
+.habit-form-container select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.habit-form-container input:focus,
+.habit-form-container select:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 6px rgba(118, 75, 162, 0.4);
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-buttons button[type="submit"] {
+  background: #764ba2;
+  color: white;
+}
+
+.form-buttons button[type="submit"]:hover {
+  background: #667eea;
+}
+
+.form-buttons .back-button {
+  background: #ccc;
+  color: #333;
+}
+
+.form-buttons .back-button:hover {
+  background: #aaa;
+}
